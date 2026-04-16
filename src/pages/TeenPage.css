@@ -1,0 +1,230 @@
+.teen-page {
+  padding-top: 80px;
+}
+
+.hero-section {
+  padding: 6rem 0;
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.05) 0%, rgba(139, 92, 246, 0.05) 100%);
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: 4rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: rgba(99, 102, 241, 0.1);
+  color: var(--primary);
+  border-radius: 2rem;
+  font-weight: 600;
+  font-size: 0.85rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero-content h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--foreground);
+}
+
+.highlight {
+  color: var(--primary);
+  position: relative;
+}
+
+.hero-lead {
+  font-size: 1.25rem;
+  color: var(--muted-foreground);
+  margin-bottom: 2.5rem;
+  max-width: 540px;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.btn-lg {
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+}
+
+.hero-image {
+  position: relative;
+}
+
+.image-placeholder {
+  width: 100%;
+  aspect-ratio: 1/1;
+  border-radius: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+}
+
+.main-visual {
+  font-size: 10rem;
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0px); }
+}
+
+.floating-card {
+  position: absolute;
+  padding: 1rem 1.5rem;
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 600;
+  z-index: 10;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.c1 { top: 20%; left: -10%; }
+.c2 { bottom: 20%; right: -10%; }
+
+.section-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.section-header h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.category-card {
+  padding: 2.5rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: all 0.3s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--primary);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05);
+}
+
+.cat-icon {
+  width: 50px;
+  height: 50px;
+  background: var(--muted);
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 5rem;
+  align-items: center;
+}
+
+.benefits-image {
+  height: 400px;
+  background: var(--muted);
+  border-radius: 3rem;
+  position: relative;
+}
+
+.stats-box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 2.5rem;
+  border-radius: 2rem;
+  display: flex;
+  gap: 3rem;
+  text-align: center;
+}
+
+.stat h3 {
+  font-size: 2.5rem;
+  color: var(--primary);
+}
+
+.benefit-list {
+  list-style: none;
+}
+
+.benefit-list li {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.benefit-list .check {
+  color: #10b981;
+}
+
+.benefit-list h4 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.cta-container {
+  padding: 5rem;
+  text-align: center;
+  border-radius: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%);
+}
+
+.cta-container h2 {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.cta-container p {
+  font-size: 1.2rem;
+  margin-bottom: 2.5rem;
+  color: var(--muted-foreground);
+}
+
+.btn-xl {
+  padding: 1.25rem 3rem;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 1024px) {
+  .hero-content h1 { font-size: 2.8rem; }
+  .hero-grid, .benefits-grid { gap: 2rem; }
+  .c1, .c2 { position: static; margin-bottom: 1rem; }
+}
+
+@media (max-width: 768px) {
+  .hero-grid, .benefits-grid { grid-template-columns: 1fr; }
+  .hero-content { text-align: center; }
+  .hero-btns { justify-content: center; }
+  .hero-lead { margin-left: auto; margin-right: auto; }
+  .hero-image { order: -1; }
+  .cta-container { padding: 3rem 1.5rem; }
+  .cta-container h2 { font-size: 2rem; }
+}
